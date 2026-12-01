@@ -19,11 +19,11 @@
 <h3 align="center">Latest from the blog</h3>
 
 <ul>
-<!-- BLOG-POST-LIST:START --><li><a href="https://blog.obp.com.tr/posts/azure-storage-permissions-now-drive-access-in-azure-ai-search-and-foundry-iq/">Azure Storage Permissions Now Drive Access in Azure AI Search and Foundry IQ</a> <sub>Nov 25, 2026</sub></li>
+<!-- BLOG-POST-LIST:START --><li><a href="https://blog.obp.com.tr/posts/hyperscale-now-supports-four-geo-replicas-more-room-for-dr-and-regional-scale-out/">Hyperscale Now Supports Four Geo-Replicas: More Room for DR and Regional Scale-Out</a> <sub>Dec 1, 2026</sub></li>
+<li><a href="https://blog.obp.com.tr/posts/mysql-80-to-84-upgrades-on-azure-now-get-pre-upgrade-validation/">MySQL 8.0 to 8.4 Upgrades on Azure Now Get Pre-Upgrade Validation</a> <sub>Dec 1, 2026</sub></li>
+<li><a href="https://blog.obp.com.tr/posts/azure-storage-permissions-now-drive-access-in-azure-ai-search-and-foundry-iq/">Azure Storage Permissions Now Drive Access in Azure AI Search and Foundry IQ</a> <sub>Nov 25, 2026</sub></li>
 <li><a href="https://blog.obp.com.tr/posts/ultra-disks-get-zonal-disaster-recovery-with-azure-site-recovery/">Ultra Disks Get Zonal Disaster Recovery with Azure Site Recovery</a> <sub>Nov 25, 2026</sub></li>
 <li><a href="https://blog.obp.com.tr/posts/azure-speech-hd-v3-voices-now-take-style-and-instruction-control/">Azure Speech HD V3 Voices Now Take Style and Instruction Control</a> <sub>Nov 24, 2026</sub></li>
-<li><a href="https://blog.obp.com.tr/posts/foundry-agent-insights-is-now-ga-find-why-your-agents-fail/">Foundry Agent Insights Is Now GA: Find Why Your Agents Fail</a> <sub>Nov 24, 2026</sub></li>
-<li><a href="https://blog.obp.com.tr/posts/ignite-2026-what-i-would-act-on-as-an-azure-and-security-engineer/">Ignite 2026: What I Would Act On as an Azure and Security Engineer</a> <sub>Nov 22, 2026</sub></li>
 <!-- BLOG-POST-LIST:END -->
 </ul>
 
