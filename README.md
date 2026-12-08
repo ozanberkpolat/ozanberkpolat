@@ -19,11 +19,11 @@
 <h3 align="center">Latest from the blog</h3>
 
 <ul>
-<!-- BLOG-POST-LIST:START --><li><a href="https://blog.obp.com.tr/posts/application-gateway-can-finally-hide-its-server-header/">Application Gateway Can Finally Hide Its Server Header</a> <sub>Dec 4, 2026</sub></li>
+<!-- BLOG-POST-LIST:START --><li><a href="https://blog.obp.com.tr/posts/azure-horizondb-now-speaks-terraform-ga-in-the-azure-provider/">Azure HorizonDB Now Speaks Terraform: GA in the Azure Provider</a> <sub>Dec 8, 2026</sub></li>
+<li><a href="https://blog.obp.com.tr/posts/post-quantum-tls-arrives-on-azure-app-service-and-azure-functions/">Post-Quantum TLS Arrives on Azure App Service and Azure Functions</a> <sub>Dec 8, 2026</sub></li>
+<li><a href="https://blog.obp.com.tr/posts/application-gateway-can-finally-hide-its-server-header/">Application Gateway Can Finally Hide Its Server Header</a> <sub>Dec 4, 2026</sub></li>
 <li><a href="https://blog.obp.com.tr/posts/mysql-flexible-server-lands-in-india-south-central/">MySQL Flexible Server Lands in India South Central</a> <sub>Dec 2, 2026</sub></li>
 <li><a href="https://blog.obp.com.tr/posts/hyperscale-now-supports-four-geo-replicas-more-room-for-dr-and-regional-scale-out/">Hyperscale Now Supports Four Geo-Replicas: More Room for DR and Regional Scale-Out</a> <sub>Dec 1, 2026</sub></li>
-<li><a href="https://blog.obp.com.tr/posts/mysql-80-to-84-upgrades-on-azure-now-get-pre-upgrade-validation/">MySQL 8.0 to 8.4 Upgrades on Azure Now Get Pre-Upgrade Validation</a> <sub>Dec 1, 2026</sub></li>
-<li><a href="https://blog.obp.com.tr/posts/azure-storage-permissions-now-drive-access-in-azure-ai-search-and-foundry-iq/">Azure Storage Permissions Now Drive Access in Azure AI Search and Foundry IQ</a> <sub>Nov 25, 2026</sub></li>
 <!-- BLOG-POST-LIST:END -->
 </ul>
 
