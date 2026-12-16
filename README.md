@@ -19,11 +19,11 @@
 <h3 align="center">Latest from the blog</h3>
 
 <ul>
-<!-- BLOG-POST-LIST:START --><li><a href="https://blog.obp.com.tr/posts/azure-lands-in-taiwan-the-new-taiwan-north-region-is-generally-available/">Azure Lands in Taiwan: The New Taiwan North Region Is Generally Available</a> <sub>Dec 9, 2026</sub></li>
+<!-- BLOG-POST-LIST:START --><li><a href="https://blog.obp.com.tr/posts/postgresql-on-azure-stops-making-you-resize-premium-ssd-v2-storage/">PostgreSQL on Azure Stops Making You Resize Premium SSD v2 Storage</a> <sub>Dec 15, 2026</sub></li>
+<li><a href="https://blog.obp.com.tr/posts/azure-lands-in-taiwan-the-new-taiwan-north-region-is-generally-available/">Azure Lands in Taiwan: The New Taiwan North Region Is Generally Available</a> <sub>Dec 9, 2026</sub></li>
 <li><a href="https://blog.obp.com.tr/posts/azure-horizondb-now-speaks-terraform-ga-in-the-azure-provider/">Azure HorizonDB Now Speaks Terraform: GA in the Azure Provider</a> <sub>Dec 8, 2026</sub></li>
 <li><a href="https://blog.obp.com.tr/posts/post-quantum-tls-arrives-on-azure-app-service-and-azure-functions/">Post-Quantum TLS Arrives on Azure App Service and Azure Functions</a> <sub>Dec 8, 2026</sub></li>
 <li><a href="https://blog.obp.com.tr/posts/application-gateway-can-finally-hide-its-server-header/">Application Gateway Can Finally Hide Its Server Header</a> <sub>Dec 4, 2026</sub></li>
-<li><a href="https://blog.obp.com.tr/posts/mysql-flexible-server-lands-in-india-south-central/">MySQL Flexible Server Lands in India South Central</a> <sub>Dec 2, 2026</sub></li>
 <!-- BLOG-POST-LIST:END -->
 </ul>
 
