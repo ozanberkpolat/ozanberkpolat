@@ -19,11 +19,11 @@
 <h3 align="center">Latest from the blog</h3>
 
 <ul>
-<!-- BLOG-POST-LIST:START --><li><a href="https://blog.obp.com.tr/posts/azure-sql-geo-replicas-now-show-their-sync-lag-in-the-portal/">Azure SQL Geo Replicas Now Show Their Sync Lag in the Portal</a> <sub>Dec 16, 2026</sub></li>
+<!-- BLOG-POST-LIST:START --><li><a href="https://blog.obp.com.tr/posts/an-ai-skill-that-migrates-your-net-app-from-systemdatasqlclient-to-microsoftdatasqlclient/">An AI Skill That Migrates Your .NET App from System.Data.SqlClient to Microsoft.Data.SqlClient</a> <sub>Dec 18, 2026</sub></li>
+<li><a href="https://blog.obp.com.tr/posts/service-tags-now-ga-for-inbound-rules-in-azure-network-security-perimeter/">Service Tags Now GA for Inbound Rules in Azure Network Security Perimeter</a> <sub>Dec 18, 2026</sub></li>
+<li><a href="https://blog.obp.com.tr/posts/azure-sql-geo-replicas-now-show-their-sync-lag-in-the-portal/">Azure SQL Geo Replicas Now Show Their Sync Lag in the Portal</a> <sub>Dec 16, 2026</sub></li>
 <li><a href="https://blog.obp.com.tr/posts/postgresql-on-azure-stops-making-you-resize-premium-ssd-v2-storage/">PostgreSQL on Azure Stops Making You Resize Premium SSD v2 Storage</a> <sub>Dec 15, 2026</sub></li>
 <li><a href="https://blog.obp.com.tr/posts/azure-lands-in-taiwan-the-new-taiwan-north-region-is-generally-available/">Azure Lands in Taiwan: The New Taiwan North Region Is Generally Available</a> <sub>Dec 9, 2026</sub></li>
-<li><a href="https://blog.obp.com.tr/posts/azure-horizondb-now-speaks-terraform-ga-in-the-azure-provider/">Azure HorizonDB Now Speaks Terraform: GA in the Azure Provider</a> <sub>Dec 8, 2026</sub></li>
-<li><a href="https://blog.obp.com.tr/posts/post-quantum-tls-arrives-on-azure-app-service-and-azure-functions/">Post-Quantum TLS Arrives on Azure App Service and Azure Functions</a> <sub>Dec 8, 2026</sub></li>
 <!-- BLOG-POST-LIST:END -->
 </ul>
 
