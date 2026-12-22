@@ -19,11 +19,11 @@
 <h3 align="center">Latest from the blog</h3>
 
 <ul>
-<!-- BLOG-POST-LIST:START --><li><a href="https://blog.obp.com.tr/posts/azure-databricks-private-network-gateway-is-now-ga-serverless-compute-meets-your-vnet/">Azure Databricks Private Network Gateway Is Now GA: Serverless Compute Meets Your VNet</a> <sub>Dec 19, 2026</sub></li>
+<!-- BLOG-POST-LIST:START --><li><a href="https://blog.obp.com.tr/posts/mssql-python-now-speaks-vectors-natively-vector-type-ga/">mssql-python Now Speaks Vectors Natively: Vector Type GA</a> <sub>Dec 22, 2026</sub></li>
+<li><a href="https://blog.obp.com.tr/posts/vector-data-type-lands-in-tedious-nodejs-gets-native-sql-server-vectors/">Vector Data Type Lands in tedious: Node.js Gets Native SQL Server Vectors</a> <sub>Dec 22, 2026</sub></li>
+<li><a href="https://blog.obp.com.tr/posts/azure-databricks-private-network-gateway-is-now-ga-serverless-compute-meets-your-vnet/">Azure Databricks Private Network Gateway Is Now GA: Serverless Compute Meets Your VNet</a> <sub>Dec 19, 2026</sub></li>
 <li><a href="https://blog.obp.com.tr/posts/an-ai-skill-that-migrates-your-net-app-from-systemdatasqlclient-to-microsoftdatasqlclient/">An AI Skill That Migrates Your .NET App from System.Data.SqlClient to Microsoft.Data.SqlClient</a> <sub>Dec 18, 2026</sub></li>
 <li><a href="https://blog.obp.com.tr/posts/service-tags-now-ga-for-inbound-rules-in-azure-network-security-perimeter/">Service Tags Now GA for Inbound Rules in Azure Network Security Perimeter</a> <sub>Dec 18, 2026</sub></li>
-<li><a href="https://blog.obp.com.tr/posts/azure-sql-geo-replicas-now-show-their-sync-lag-in-the-portal/">Azure SQL Geo Replicas Now Show Their Sync Lag in the Portal</a> <sub>Dec 16, 2026</sub></li>
-<li><a href="https://blog.obp.com.tr/posts/postgresql-on-azure-stops-making-you-resize-premium-ssd-v2-storage/">PostgreSQL on Azure Stops Making You Resize Premium SSD v2 Storage</a> <sub>Dec 15, 2026</sub></li>
 <!-- BLOG-POST-LIST:END -->
 </ul>
 
